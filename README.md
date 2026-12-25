@@ -92,7 +92,7 @@ Random Forest was not selected because it had the lowest recall (47.6%) and ROC-
 
 ## 8. How to Run
 
-1. Open the notebook (`churn.ipynb`) in Google Colab.
+1. Open the notebook (`task2.ipynb`) in Google Colab.
 2. Upload the Telco Customer Churn CSV dataset.
 3. Update the dataset file path if necessary.
 4. Run the notebook cells sequentially.
